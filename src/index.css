@@ -1,0 +1,14 @@
+@import "tailwindcss";
+@import "@/styles/glass-tokens.css";
+
+/* Tailwind v4 默认 dark: 跟随 prefers-color-scheme；这里改为跟随 GlassProvider 写入的
+   .dark 类（与 [data-theme="dark"] 同步），否则浅色主题在深色系统上会被组件内的
+   dark:text-white 误伤。 */
+@custom-variant dark (&:where(.dark, .dark *, [data-theme="dark"], [data-theme="dark"] *));
+
+@layer base {
+  *, *::before, *::after { box-sizing: border-box; }
+  html { color-scheme: light dark; -webkit-text-size-adjust: 100%; }
+  body { margin: 0; min-width: 320px; min-height: 100dvh; }
+  button, input, select, textarea { font: inherit; }
+}

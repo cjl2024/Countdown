@@ -1,0 +1,13 @@
+node_modules/
+dist/
+dist-server/
+server/data/*.db
+server/data/*.db-shm
+server/data/*.db-wal
+.env
+.env.local
+.research/
+*.log
+.DS_Store
+llm.md
+.dshwolf
